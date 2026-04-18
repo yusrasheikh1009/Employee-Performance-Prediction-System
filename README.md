@@ -1,9 +1,9 @@
-# 🧠 Employee Performance Intelligence System (AI-Powered HR Analytics)
+# 🧠 Employee Performance Prediction System 
 
 ---
 
 ## 📌 Overview
-The **Employee Performance Intelligence System** is an AI-powered HR analytics platform designed to evaluate employee performance, predict future growth potential, and generate actionable workforce insights.
+The **Employee Performance prediction System** is an AI-powered HR analytics platform designed to evaluate employee performance, predict future growth potential, and generate actionable workforce insights.
 
 The system simulates real-world HR intelligence tools used in enterprises to support data-driven decisions such as promotions, training recommendations, risk analysis, and performance tracking.
 
@@ -109,6 +109,11 @@ http://localhost:8501
 ```
 
 ---
+## 📸 Dashboard Screenshots
+
+### 🧠 Dashboard
+![Dashboard](images/dashboard.png)
+
 
 ## ⚠️ Important Notes
 

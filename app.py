@@ -7,11 +7,13 @@ from ml_models import load_model
 from engine import EmployeeAIEngine
 
 # ---------------- PAGE CONFIG ----------------
-st.set_page_config(page_title="Employee Performance Prediction System", layout="wide")
+st.set_page_config(
+    page_title="Employee Performance Prediction System",
+    layout="wide"
+)
 
 # ---------------- TITLE ----------------
 st.title("🧠 Employee Performance Prediction System")
-
 st.markdown("AI-powered system to predict employee performance and generate HR insights.")
 
 # ---------------- DATA PIPELINE ----------------
@@ -30,7 +32,7 @@ col3.metric("High Performers", len(df[df["score"] > 75]))
 
 st.markdown("---")
 
-# ---------------- FILTER ----------------
+# ---------------- FILTER SECTION ----------------
 role = st.selectbox("Select Role", df["role"].unique())
 filtered_df = df[df["role"] == role]
 
@@ -50,6 +52,7 @@ st.write(f"**Role:** {emp['role']}")
 st.write(f"**Experience:** {emp['experience']} years")
 st.write(f"**Predicted Performance Score:** {round(score, 2)}")
 
+# ---------------- PREDICTION INSIGHTS ----------------
 st.markdown("### 🔮 Prediction Insights")
 
 st.success(engine.predict_future(score, emp["experience"]))
